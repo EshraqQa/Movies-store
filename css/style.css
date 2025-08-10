@@ -1,0 +1,825 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1E1E1E;
+    font-family: "Manrope", serif;
+    font-family: Arial, sans-serif;
+    color: #fff;
+
+
+}
+
+
+
+/* genral */
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* /////////////////////////start navbar /////////////////*/
+nav {
+    background-color: rgb(40, 40, 40);
+    color: #fff;
+}
+
+nav .clearfix {
+    clear: both;
+}
+
+
+nav .logo {
+    float: left;
+    width: 50%;
+}
+
+nav .logo h1 {
+    padding-left: 20px;
+
+}
+
+nav .menu {
+    float: right;
+    width: 50%;
+}
+
+nav .menu ul {
+    list-style: none;
+}
+
+nav .menu ul li {
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+    margin-top: 5px;
+
+}
+nav .menu ul li a{
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+}
+
+
+/* nav .menu ul li::after{
+  content: " ";
+  width: 40px;
+  height: 2px;
+  top: 10px;
+  left: 0px;
+  position: absolute;
+  color: #E50000;
+} */
+
+/* /////////////////////////end navbar////////////////// */
+
+/* ////////////////////////strat  header//////////// */
+
+header {
+    background-image: url(../assets/images/Container.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 550px;
+}
+
+header .info {
+    text-align: center;
+    padding-top: 100px;
+    color: #fff;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+header .info h1 {
+    font-size: 48px;
+}
+
+header .info p {
+    font-size: 15px;
+    color: #999999;
+}
+
+header .info button {
+    font-family: inherit;
+    font-size: 18px;
+    height: 52px;
+
+    background: linear-gradient(to bottom, #E50000 0%, #E50000 100%);
+    color: white;
+    padding: 0.8em 1.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s;
+}
+
+header .info button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+header .info button:active {
+    transform: scale(0.95);
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header .info button span {
+    display: block;
+    margin-left: 0.4em;
+    transition: all 0.3s;
+}
+
+header .info button svg {
+    width: 18px;
+    height: 18px;
+    fill: white;
+    transition: all 0.3s;
+}
+
+header .info button .svg-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin-right: 0.5em;
+    transition: all 0.3s;
+}
+
+header .info button:hover .svg-wrapper {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+header .info button:hover svg {
+    transform: rotate(45deg);
+}
+header .row{
+    justify-content: center;
+}
+header .row .icons {
+    display: flex;
+    margin-left: 20px;
+}
+header .row .icons .icon-card{
+   height: 48px;
+   width: 48px;
+   border-radius: 8px;
+   background-color: #0F0F0F;
+   margin-right: 8px;
+}
+header .row .icons .icon-card img{
+    margin-top: 10px;
+}
+/* /////////////////////////////////////////////end header ////////////////////*/
+
+/* ////////////////////////////////////////strat explore ////////////////////*/
+/* ///////////////////////////////////the second section//////////////////////// */
+
+/* section الاشارات التنقل الي قبل الصور الاربع */
+.categories-section {
+  background-color: #1a1a1a;
+  padding-bottom: 30px;
+  padding-top: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 1195px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content {
+  text-align: left;
+  max-width: 70%;
+  margin-left: 20px;
+}
+
+.content h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.content p {
+  font-size: 14px;
+  color: #bbb;
+  margin: 0;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 20px;
+}
+
+.nav-btn {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+}
+
+.nav-btn:hover {
+  background-color: #555;
+}
+
+.dots {
+  display: flex;
+  gap: 5px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #555;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background-color: #e50914;
+}
+
+/* end////////////////////////////////////////////////end */
+
+/* تكملت */
+.explore .card {
+    background-color: #262626;
+    color: #fff;
+    height: 342px;
+    width: 295.4px;
+    text-align: center;
+    border-radius: 12px;
+    padding-top: 30px;
+    margin-bottom: 60px;
+    flex: 23.5%;
+    max-width: 23.5%;
+  
+}
+
+.explore .card .pi-card{
+  background-color: #080808;
+  width:235px;
+  height: 265px;
+    align-content: center;
+    margin-left: 20px;
+}
+.explore .card:not(:nth-last-of-type(1)) {
+    margin-right: 2%;  
+}
+
+.explore .card img {
+    width: 115px;
+    height: 130px;
+}
+.explore .card .detials{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.explore .card .detials h2{
+    margin: 0;
+    padding: 0;
+}
+.explore .card .detials i{
+    margin-top: 7px;
+}
+/* /////////////////////////////////end explor///////////////////// */
+/* ////////////////////////the third section //////////////////*/
+  
+  .devices-section {
+    text-align: center;
+    padding: 2em;
+  }
+  
+  .devices-section h1 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+  }
+  
+  .devices-section p {
+    font-size: 1em;
+    margin-bottom: 2em;
+    color: #ccc;
+  }
+  
+  .devices-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5em;
+    padding: 0 2em;
+  }
+  
+  .device-card {
+    background-color: #1c1c1c;
+    padding: 1.5em;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+  }
+  
+  .device-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .icon {
+    font-size: 2em;
+    margin-bottom: 1em;
+  }
+  
+  .device-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+  }
+  
+  .device-card p {
+    font-size: 0.9em;
+    color: #aaa;
+  }
+
+
+/* ////////////////////end third section///////////////////// */
+/* //////////////////////the forth Section////////////// */
+
+
+.faq-header-all{
+  display: flex;
+  /* width: 2600; */
+}
+
+.faq-section {
+    max-width: 1200px;
+    margin: 0rem auto;
+    padding: 2rem;
+    /* text-align: center; */
+  }
+  
+  .faq-header {
+    margin-bottom: 2rem;
+    /* float: left; */
+    width: 70%;
+  }
+  .faq-header-btn{
+    /* float: right; */
+    width: 25%;
+    padding-left: 200px;
+    padding-top: 30px;
+   
+
+  }
+  
+  .faq-header h4 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-right: 0%;
+  }
+  
+  .faq-header p {
+    color: #bbb;
+    font-size: 1rem;
+  }
+  
+  .faq-header-btn .ask-button {
+    background-color:red;
+    color: #fff;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .faq-header .ask-button:hover {
+    background-color: #e53535;
+  }
+  
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1rem
+  }
+  
+  .faq-item {
+    background-color: #1a1a1a;
+    border-bottom: 1px solid #333;
+    border-radius: 2px;
+    border-color:rgb(75, 37, 37);
+    overflow: hidden;
+  }
+  
+  .faq-question {
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  
+  .faq-question:hover {
+    background-color: #292929;
+  }
+  
+  .faq-question span {
+    background-color: #333;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .faq-answer {
+    display: none;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #ccc;
+    background-color: #222;
+  }
+  
+  .faq-item.open .faq-answer {
+    display: block;
+  }
+
+
+  /* ///////////////////////////////the  end forth section/////////// */
+  /* ///////////////////////////////the  star fifth section/////////// */
+/* 
+.inputs input:not(:last-of-type){
+  background-attachment: #fff;
+  width: 50%;
+  height:30px;
+  color: #0F0F0F;
+  border-radius: 8px;
+  margin: 10px;
+  padding: 3px;
+
+
+}
+.inputs textarea{
+  background-color: none;
+  width: 50%;
+  height:30px;
+  border-color:#bbb;
+  color:#fff;
+  border-radius: 5%;
+}
+.inputs input:last-of-type{
+
+background-color: red;
+color: #fff;
+width:60px;
+cursor: pointer;
+}
+
+
+.inputs input:last-of-type:hover{
+background-color: blue;
+color: black;
+transform: 1.1;
+border-radius: 8px;
+
+
+} */
+
+/* القسم الخامس  */
+
+
+.pricing-section {
+  padding: 30px;
+}
+
+.pricing-section h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.pricing-section p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.toggle-all{
+display: flex;
+
+}
+.toggle-header{
+  /* padding-left: 30px; */
+}
+
+.toggle-buttons {
+  padding-top: 30px;
+  margin-bottom: 30px;
+  width: 30%;
+}
+
+.toggle-buttons button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.toggle-buttons .active {
+  background-color: #e50914;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+}
+
+.plan h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.plan p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.plan .price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.plan .price span {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.trial-btn {
+  background-color:red;
+
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 45%;
+}
+
+.choose-btn {
+  background-color:#1a1a1a;
+
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 45%;
+}
+
+.trial-btn:hover {
+  background-color: #c92830;
+
+}
+
+
+.choose-btn:hover {
+  background-color:#1E1E1E;
+
+}
+/* انتهى القسم الخامس  */
+
+  
+.panner{
+    height: 250px;
+    width: 100%;
+    background-image: url(../assets/img/7.png);
+    margin-bottom: 40px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-left: 10px;
+    padding-top: 30px;
+}
+
+.panner overlay{
+    position: relative;
+    padding: 0;
+    margin: 0;
+    top: 0;
+    right: 0;
+    height:100%;
+    width:100%;
+    background-color: rgba(0,0,0,0.8);
+}
+ .panner .info{
+    position: absolute;
+    color: #fff;
+ }
+
+
+
+
+
+/* login ////////////////////////////////////////login*/
+.login-container {
+  background-color:#080808;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 400px;
+  text-align: center;
+}
+
+/* تنسيق العنوان */
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* تنسيق الحقول */
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* تنسيق الحقول النصية */
+label {
+  font-size: 14px;
+  color: #555;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* تنسيق مدخلات النص */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color:#080808;
+}
+
+
+/* تنسيق زر التسجيل */
+
+.all-login{
+
+  font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.login-btn {
+  background-color:red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 50%;
+}
+
+/* تأثير عند مرور الماوس فوق الزر */
+.login-btn:hover {
+  background-color: #45a049;
+  border-radius: 50px;
+}
+/* end login ///////////////////////*/
+/* ///////////////////////////////footer */
+
+
+.footer {
+  background-color: #000;
+  padding: 20px 40px;
+  color: #aaa;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-column h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons li a {
+  font-size: 1.2rem;
+  color: #aaa;
+}
+
+.social-icons li a:hover {
+  color: #fff;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 20px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.footer-links li a:hover {
+  color: #fff;
+}
+
